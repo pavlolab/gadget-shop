@@ -6,6 +6,12 @@ A fully featured, high-performance e-commerce web application designed for explo
 
 [🔗 View Live Project](https://pavlolab.github.io/gadget-shop)
 
+<img src="./src/assets/screenshots/1.png" width="400"> | <img src="./src/assets/screenshots/2.png" width="400"> |
+<img src="./src/assets/screenshots/3.png" width="400"> | <img src="./src/assets/screenshots/4.png" width="400"> |
+<img src="./src/assets/screenshots/5.png" width="400"> | <img src="./src/assets/screenshots/6.png" width="400"> |
+<img src="./src/assets/screenshots/7.png" width="400"> | <img src="./src/assets/screenshots/8.png" width="400"> |
+<img src="./src/assets/screenshots/9.png" width="400"> | <img src="./src/assets/screenshots/10.png" width="400"> |
+
 ## ✨ Key Features
 
 - **Product Catalog:** Seamless exploration of modern devices with dynamic filtering and multi-criteria sorting (by price, age, or alphabetically).
